@@ -1,0 +1,17 @@
+{
+  "name": "n8n-nodes-stealthified",
+  "version": "1.0.0",
+  "description": "n8n community node for Stealthified AI Humanizer & Built-In GPTZero AI Detector API (13 languages)",
+  "keywords": ["n8n-community-node-package", "n8n", "stealthified", "ai-humanizer", "gptzero", "ai-detector"],
+  "license": "MIT",
+  "homepage": "https://stealthified.com/ai-humanizer-api",
+  "author": { "name": "Stealthified", "email": "hello@stealthified.com", "url": "https://stealthified.com" },
+  "repository": { "type": "git", "url": "https://github.com/BernathYoni/n8n-nodes-stealthified.git" },
+  "main": "index.js",
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/StealthifiedApi.credentials.js"],
+    "nodes": ["dist/nodes/Stealthified/Stealthified.node.js"]
+  },
+  "peerDependencies": { "n8n-workflow": "*" }
+}
